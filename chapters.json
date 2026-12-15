@@ -1,0 +1,172 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. What does a representation commit to?",
+    "part": "I · Representation as a discipline"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Which facts must an intelligent system be able to state?",
+    "part": "I · Representation as a discipline"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Making a program’s own expressions available to it",
+    "part": "I · Representation as a discipline"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Trading a richer language for easier inference",
+    "part": "I · Representation as a discipline"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Why success in a microworld may not transfer",
+    "part": "I · Representation as a discipline"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Representing a word through its associations",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. What understanding adds beyond literal words",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Learning relations from informative contrasts",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Concept identity versus shared reference",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Separate the levels of a network",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Give each edge a logical contract",
+    "part": "II · Associative structures"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Frames as structured expectations",
+    "part": "III · Structured objects"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Structured descriptions and access in KRL",
+    "part": "III · Structured objects"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Translate frame constraints explicitly",
+    "part": "III · Structured objects"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Make practical reasoning expressible",
+    "part": "IV · Logic and formal consequence"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Reason about proofs without erasing levels",
+    "part": "IV · Logic and formal consequence"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Inheritance when a subclass is exceptional",
+    "part": "IV · Logic and formal consequence"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Logic as a specification for everyday reasoning",
+    "part": "IV · Logic and formal consequence"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Putting control choices in the reasoning program",
+    "part": "V · Procedures and rule execution"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Frames between declarations and procedures",
+    "part": "V · Procedures and rule execution"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Production rules for an interactive consultation",
+    "part": "V · Procedures and rule execution"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Reasoning about which reasoning to do",
+    "part": "V · Procedures and rule execution"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Drawing provisional conclusions with defaults",
+    "part": "VI · Alternative approaches"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. Specify what a knowledge base can be told and asked",
+    "part": "VI · Alternative approaches"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. What a representation lets you see",
+    "part": "VI · Alternative approaches"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26. Simulate a structure in a diagram",
+    "part": "VI · Alternative approaches"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27. Fuse incomplete evidence without filling gaps",
+    "part": "VI · Alternative approaches"
+  },
+  {
+    "file": "docs/28.md",
+    "title": "28. Formalize everyday physical expectations",
+    "part": "VII · Commonsense models"
+  },
+  {
+    "file": "docs/29.md",
+    "title": "29. Select relevant links in a causal memory",
+    "part": "VII · Commonsense models"
+  },
+  {
+    "file": "docs/30.md",
+    "title": "30. Propagate constraints across time spans",
+    "part": "VII · Commonsense models"
+  },
+  {
+    "file": "docs/31.md",
+    "title": "31. Reason about descriptions without flattening them",
+    "part": "VII · Commonsense models"
+  },
+  {
+    "file": "docs/bibliography.md",
+    "title": "VIII. Using the bibliography",
+    "part": "VIII · Bibliography"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-reading review",
+    "part": "Guide"
+  }
+]
